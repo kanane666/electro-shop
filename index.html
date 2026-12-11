@@ -84,6 +84,139 @@
         text-decoration: none;
         font-size: 14px;
       }
+      /* HERO */
+
+      .section-hero {
+        width: 100%;
+        min-height: 480px;
+        padding: 30px 5%;
+        background-color: rgba(213, 213, 255, 0.3);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+      }
+
+      .content-hero {
+        width: 55%;
+      }
+
+      .titre-hero {
+        margin: 0 0 20px;
+        font-size: 46px;
+        line-height: 1.15;
+      }
+
+      .description-hero {
+        font-size: 15px;
+        line-height: 1.7;
+        color: #555;
+      }
+
+      .content-btn {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        margin-top: 25px;
+      }
+
+      .btn2 {
+        padding: 12px 22px;
+        background-color: white;
+        color: black;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      /* CARTE PROMOTIONNELLE */
+
+      .content-img {
+        width: 40%;
+        padding: 20px;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 18px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 8px 15px;
+        margin-bottom: 12px;
+        background-color: black;
+        color: white;
+        border-radius: 20px;
+        font-size: 12px;
+      }
+
+      .img-hero {
+        width: 100%;
+        height: 190px;
+        object-fit: cover;
+        border-radius: 12px;
+      }
+
+      .titre-pack {
+        margin: 12px 0 5px;
+        font-size: 19px;
+      }
+
+      .description-pack {
+        margin: 0;
+        font-size: 13px;
+        color: #666;
+        line-height: 1.5;
+      }
+
+      .contain-carte {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .carte {
+        padding: 12px;
+        background-color: #f5f6fa;
+        border: 1px solid #e5e5ee;
+        border-radius: 10px;
+      }
+
+      .carte h3 {
+        margin: 0 0 5px;
+        font-size: 17px;
+      }
+
+      .carte p {
+        margin: 0;
+        font-size: 12px;
+        color: #777;
+      }
+
+      /* CONTENU PRINCIPAL */
+
+      .contenu {
+        width: 90%;
+        margin: 0 auto;
+      }
+
+      .section {
+        margin-top: 45px;
+      }
+
+      .titre-section {
+        margin: 0 0 8px;
+        font-size: 24px;
+      }
+
+      .texte-section {
+        margin: 0;
+        font-size: 14px;
+        color: #777;
+        line-height: 1.5;
+      }
     </style>
   </head>
 
@@ -111,8 +244,69 @@
         </div>
       </div>
     </header>
+
     <!-- Section hero -->
-    <section></section>
+    <section>
+      <div class="section-hero" id="accueil">
+        <div class="content-hero">
+          <h1 class="titre-hero">
+            Équipez votre maison avec des appareils modernes et fiables.
+          </h1>
+
+          <p class="description-hero">
+            Découvrez notre sélection d'électroménagers : réfrigérateurs,
+            machines à laver, micro-ondes et petits appareils pour faciliter
+            votre quotidien. Profitez de produits de qualité à des prix
+            accessibles.
+          </p>
+
+          <div class="content-btn">
+            <a href="#produits" class="bouton">Acheter maintenant</a>
+            <a href="#categories" class="btn2">Explorer les catégories</a>
+          </div>
+        </div>
+
+        <div class="content-img">
+          <div class="badge">Promo de la semaine</div>
+
+          <img
+            src="images/pack-electro.png"
+            alt="Pack électroménager"
+            class="img-hero"
+          />
+
+          <h3 class="titre-pack">Pack Cuisine Essentiel</h3>
+
+          <p class="description-pack">
+            Un ensemble pratique pour équiper votre cuisine : blender,
+            micro-ondes et bouilloire.
+          </p>
+
+          <div class="contain-carte">
+            <div class="carte">
+              <h3>-20%</h3>
+              <p>Sur le pack</p>
+            </div>
+
+            <div class="carte">
+              <h3>48h</h3>
+              <p>Livraison rapide</p>
+            </div>
+
+            <div class="carte">
+              <h3>1 an</h3>
+              <p>Garantie</p>
+            </div>
+
+            <div class="carte">
+              <h3>7j/7</h3>
+              <p>Assistance client</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Section des catégories -->
     <section></section>
     <!-- Section des produits populaires -->
