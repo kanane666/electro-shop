@@ -262,76 +262,111 @@
       }
       /* PRODUITS */
 
-        .grille-produits {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            margin-top: 20px;
-        }
+      .grille-produits {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+      }
 
-        .produit {
-            padding: 15px;
-            background-color: white;
-            border: 1px solid #eee;
-            border-radius: 12px;
-        }
+      .produit {
+        padding: 15px;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 12px;
+      }
 
-        .image-produit {
-            position: relative;
-            width: 100%;
-            height: 220px;
-            overflow: hidden;
-            border-radius: 10px;
-            background-color: #eee;
-        }
+      .image-produit {
+        position: relative;
+        width: 100%;
+        height: 220px;
+        overflow: hidden;
+        border-radius: 10px;
+        background-color: #eee;
+      }
 
-        .image-produit img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+      .image-produit img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
 
-        .etiquette-image {
-            position: absolute;
-            top: 10px;
-            left: 10px;
-            margin: 0;
-            background-color: white;
-        }
+      .etiquette-image {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        margin: 0;
+        background-color: white;
+      }
 
-        .nom-produit {
-            margin: 12px 0 6px;
-            font-size: 17px;
-        }
+      .nom-produit {
+        margin: 12px 0 6px;
+        font-size: 17px;
+      }
 
-        .description-produit {
-            min-height: 40px;
-            margin: 0;
-            font-size: 13px;
-            color: #777;
-            line-height: 1.5;
-        }
+      .description-produit {
+        min-height: 40px;
+        margin: 0;
+        font-size: 13px;
+        color: #777;
+        line-height: 1.5;
+      }
 
-        .bas-produit {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-top: 15px;
-        }
+      .bas-produit {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 15px;
+      }
 
-        .prix {
-            font-size: 17px;
-            font-weight: bold;
-        }
+      .prix {
+        font-size: 17px;
+        font-weight: bold;
+      }
 
-        .ajouter {
-            padding: 9px 16px;
-            background-color: black;
-            color: white;
-            border: none;
-            border-radius: 8px;
-            font-size: 12px;
-        }
+      .ajouter {
+        padding: 9px 16px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 12px;
+      }
+      /* AVANTAGES */
+
+      .grille-avantages {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+      .avantage {
+        padding: 20px;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 12px;
+      }
+
+      .icone-avantage {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 12px;
+        background-color: #eee;
+        border-radius: 10px;
+      }
+
+      .avantage h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+
+      .avantage p {
+        margin: 0;
+        color: #777;
+        font-size: 13px;
+        line-height: 1.5;
+      }
     </style>
   </head>
 
@@ -600,7 +635,35 @@
       </div>
     </section>
     <!-- Section des avantages -->
-    <section></section>
+    <section>
+      <div class="section">
+        <h2 class="titre-section">Pourquoi nous choisir ?</h2>
+
+        <p class="texte-section">
+          Des services pensés pour rendre votre expérience plus agréable.
+        </p>
+
+        <div class="grille-avantages">
+          <div class="avantage">
+            <div class="icone-avantage"></div>
+            <h3>Livraison rapide</h3>
+            <p>Recevez vos commandes rapidement et directement chez vous.</p>
+          </div>
+
+          <div class="avantage">
+            <div class="icone-avantage"></div>
+            <h3>Garantie et SAV</h3>
+            <p>Profitez d'une assistance et d'une garantie sur vos produits.</p>
+          </div>
+
+          <div class="avantage">
+            <div class="icone-avantage"></div>
+            <h3>Paiement sécurisé</h3>
+            <p>Des solutions de paiement simples et sécurisées.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Section formulaire de contact -->
     <section></section>
   </body>
