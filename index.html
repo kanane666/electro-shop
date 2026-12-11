@@ -217,6 +217,49 @@
         color: #777;
         line-height: 1.5;
       }
+      /* CATEGORIES */
+
+      .grille-categories {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+      .categorie {
+        padding: 15px;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 12px;
+      }
+
+      .image-categorie {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 9px;
+      }
+
+      .etiquette {
+        display: inline-block;
+        margin-top: 12px;
+        padding: 5px 10px;
+        background-color: #eee;
+        color: #555;
+        border-radius: 7px;
+        font-size: 11px;
+      }
+
+      .nom-categorie {
+        margin: 9px 0 5px;
+        font-size: 17px;
+      }
+
+      .detail-categorie {
+        margin: 0;
+        font-size: 13px;
+        color: #777;
+      }
     </style>
   </head>
 
@@ -308,7 +351,61 @@
     </section>
 
     <!-- Section des catégories -->
-    <section></section>
+    <section>
+      <div class="section" id="categories">
+        <h2 class="titre-section">Nos catégories</h2>
+
+        <p class="texte-section">
+          Découvrez nos différentes catégories de produits électroménagers.
+        </p>
+
+        <div class="grille-categories">
+          <div class="categorie">
+            <img
+              src="images/micro-onde.png"
+              class="image-categorie"
+              alt="Micro-ondes"
+            />
+            <span class="etiquette">Cuisine</span>
+            <h3 class="nom-categorie">Micro-ondes</h3>
+            <p class="detail-categorie">Pour une cuisine rapide et pratique.</p>
+          </div>
+
+          <div class="categorie">
+            <img
+              src="images/refirgerateur.png"
+              class="image-categorie"
+              alt="Réfrigérateur"
+            />
+            <span class="etiquette">Froid</span>
+            <h3 class="nom-categorie">Réfrigérateurs</h3>
+            <p class="detail-categorie">Conservation et économie d'énergie.</p>
+          </div>
+
+          <div class="categorie">
+            <img
+              src="images/lave-linge.png"
+              class="image-categorie"
+              alt="Machine à laver"
+            />
+            <span class="etiquette">Entretien</span>
+            <h3 class="nom-categorie">Lave-linge</h3>
+            <p class="detail-categorie">Pour un linge toujours propre.</p>
+          </div>
+
+          <div class="categorie">
+            <img
+              src="images/aspirateur.png"
+              class="image-categorie"
+              alt="Aspirateur"
+            />
+            <span class="etiquette">Maison</span>
+            <h3 class="nom-categorie">Aspirateurs</h3>
+            <p class="detail-categorie">Un nettoyage simple et efficace.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <!-- Section des produits populaires -->
     <section></section>
     <!-- Section des avantages -->
