@@ -367,6 +367,75 @@
         font-size: 13px;
         line-height: 1.5;
       }
+      /* CONTACT */
+
+      .grille-contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 20px;
+      }
+
+      .bloc-contact {
+        padding: 20px;
+        background-color: white;
+        border: 1px solid #eee;
+        border-radius: 12px;
+      }
+
+      .bloc-contact h3 {
+        margin: 0 0 15px;
+        font-size: 17px;
+      }
+
+      .info-contact {
+        margin: 0 0 12px;
+        font-size: 14px;
+        color: #666;
+      }
+
+      .horaires {
+        margin: 20px 0;
+        font-size: 13px;
+        color: #666;
+      }
+
+      .formulaire {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .formulaire input,
+      .formulaire textarea {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 13px;
+      }
+
+      .formulaire input {
+        height: 42px;
+      }
+
+      .formulaire textarea {
+        height: 100px;
+      }
+
+      .formulaire button {
+        height: 42px;
+        background-color: black;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 13px;
+      }
+
+      .contact {
+        margin-bottom: 50px;
+      }
     </style>
   </head>
 
@@ -665,6 +734,42 @@
       </div>
     </section>
     <!-- Section formulaire de contact -->
-    <section></section>
+    <section>
+      <div class="section contact" id="contact">
+        <h2 class="titre-section">Contactez-nous</h2>
+
+        <p class="texte-section">
+          Une question sur un produit ? Notre équipe est disponible pour vous
+          aider.
+        </p>
+
+        <div class="grille-contact">
+          <div class="bloc-contact">
+            <h3>Nos informations</h3>
+
+            <p class="info-contact">📍 Dakar, Sénégal</p>
+            <p class="info-contact">📞 +221 77 000 00 00</p>
+            <p class="info-contact">✉ contact@electroshop.sn</p>
+
+            <p class="horaires">Horaires : du lundi au samedi, de 9h à 19h.</p>
+
+            <a href="#produits" class="bouton">Voir les produits</a>
+          </div>
+
+          <div class="bloc-contact">
+            <form class="formulaire">
+              <h3>Envoyer un message</h3>
+
+              <input type="text" placeholder="Votre nom" />
+              <input type="tel" placeholder="Votre téléphone" />
+              <input type="email" placeholder="Votre adresse email" />
+              <textarea placeholder="Votre message"></textarea>
+
+              <button type="button">Envoyer</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
